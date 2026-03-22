@@ -48,6 +48,7 @@ namespace Entrega_de_Pizzas
             if (txtQuantidade.Text == "")
             {
                 lblPreco.Text = "Introduza a quantidade!";
+                txtPrecoFinalPizza.Text = "";
                 return; 
             }
 
