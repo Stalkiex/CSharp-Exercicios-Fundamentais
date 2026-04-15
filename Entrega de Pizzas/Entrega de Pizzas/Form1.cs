@@ -12,22 +12,25 @@ namespace Entrega_de_Pizzas
 {
     public partial class Form1 : Form
     {
+        // preço base da pizza selecionada, guardado para os cálculos dos extras/desconto
+        int precoPizza = 0;
+
         public Form1()
         {
             InitializeComponent();
 
-            //Adicionar as Pizza
+            //Adicionar as Pizzas
             cboPizza.Items.Add("Carbonara");
             cboPizza.Items.Add("Ananas");
             cboPizza.Items.Add("Anchovas");
         }
 
-        //Método para fazer os cálculos e fazer por partes
+        //Método principal: calcula o preço final (pizza x quantidade + extras - desconto)
         void AssociarPizza()
         {
-            int precoPizza = 0;
             int quantidade = 0;
             int precoFinalPizza = 0;
+            int valorExtras = 0;
 
             if (cboPizza.Text == "Carbonara")
             {
@@ -49,20 +52,27 @@ namespace Entrega_de_Pizzas
             {
                 lblPreco.Text = "Introduza a quantidade!";
                 txtPrecoFinalPizza.Text = "";
-                return; 
+                return;
             }
-
 
             //Converter o texto de quantidade para int
             quantidade = Convert.ToInt32(txtQuantidade.Text);
 
-            //Preço final da Pizza
-            precoFinalPizza = precoPizza * quantidade;
+            //Apurar os extras
+            if (chkExtraQueijo.Checked) valorExtras += 1;
+            if (chkPimentos.Checked) valorExtras += 2;
+            if (chkMolhoEspecial.Checked) valorExtras += 1;
+
+            //Preço final da Pizza (base x quantidade + extras)
+            precoFinalPizza = precoPizza * quantidade + valorExtras;
+
+            //Aplicar desconto de 10%, se selecionado
+            if (rbtComDesconto.Checked)
+            {
+                precoFinalPizza = precoFinalPizza - (precoFinalPizza * 10 / 100);
+            }
 
             txtPrecoFinalPizza.Text = precoFinalPizza.ToString();
-
-          
-
         }
 
         private void cboPizza_SelectedIndexChanged(object sender, EventArgs e)
@@ -70,24 +80,41 @@ namespace Entrega_de_Pizzas
             AssociarPizza();
         }
 
+        private void chkExtras_CheckedChanged(object sender, EventArgs e)
+        {
+            AssociarPizza();
+        }
+
+        private void rbtDesconto_CheckedChanged(object sender, EventArgs e)
+        {
+            AssociarPizza();
+        }
+
+        private void btnCalcular_Click(object sender, EventArgs e)
+        {
+            AssociarPizza();
+        }
+
         private void Form1_Load(object sender, EventArgs e)
         {
-
+            //inicializar a pizza e o desconto por omissão
+            cboPizza.SelectedIndex = 0;
+            rbtSemDesconto.Checked = true;
         }
 
         private void lblPreco_Click(object sender, EventArgs e)
         {
-            
+
         }
 
         private void txtQuantidade_TextChanged(object sender, EventArgs e)
         {
-            
+            AssociarPizza();
         }
 
         private void txtPrecoFinalPizza_TextChanged(object sender, EventArgs e)
         {
-            
+
         }
     }
 }
