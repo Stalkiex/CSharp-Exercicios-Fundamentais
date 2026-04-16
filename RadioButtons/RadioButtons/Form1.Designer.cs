@@ -1,4 +1,4 @@
-﻿namespace RadioButt
+﻿namespace RadioButtons
 {
     partial class Form1
     {

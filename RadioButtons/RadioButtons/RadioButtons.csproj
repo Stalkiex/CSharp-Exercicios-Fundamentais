@@ -6,8 +6,8 @@
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
     <ProjectGuid>{C60200D2-FA07-44A8-A7CA-4DB5A90B2F33}</ProjectGuid>
     <OutputType>WinExe</OutputType>
-    <RootNamespace>RadioButt</RootNamespace>
-    <AssemblyName>RadioButt</AssemblyName>
+    <RootNamespace>RadioButtons</RootNamespace>
+    <AssemblyName>RadioButtons</AssemblyName>
     <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>

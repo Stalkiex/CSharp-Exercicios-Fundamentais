@@ -14,7 +14,7 @@ Coleção de pequenos projetos em C# (Windows Forms) desenvolvidos para treinar 
 - **ComboBox** — Combobox preenchida por código com uma lista de cidades, mostrando a cidade selecionada.
 - **Entrega de Pizzas** — Combobox com tipos de pizza e respetivo preço, checkboxes para extras (Extra-queijo, Pimentos, Molho especial) e radio buttons para desconto de 10%, com cálculo do preço final em tempo real.
 - **ListBox** — Manipulação de uma listbox: adicionar, remover e alterar nomes, incluindo pesquisa da posição de um nome na lista.
-- **RadioButt** — Seleção de sexo (Masculino/Feminino) através de radio buttons, com opção de limpar a seleção.
+- **RadioButtons** — Seleção de sexo (Masculino/Feminino) através de radio buttons, com opção de limpar a seleção.
 
 ---
 
