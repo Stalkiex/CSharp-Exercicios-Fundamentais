@@ -4,7 +4,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{779663C7-ED9F-4451-BBBC-7F2C506FF8ED}</ProjectGuid>
+    <ProjectGuid>{0F4A26D0-7BB4-4440-969E-ED7B19E14C5F}</ProjectGuid>
     <OutputType>WinExe</OutputType>
     <RootNamespace>Somar</RootNamespace>
     <AssemblyName>Somar</AssemblyName>
@@ -33,7 +33,9 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="System" />
+    <Reference Include="System">
+      <HintPath>..\..\..\..\..\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.dll</HintPath>
+    </Reference>
     <Reference Include="System.Core" />
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Data.DataSetExtensions" />

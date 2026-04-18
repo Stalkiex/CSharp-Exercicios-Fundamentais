@@ -22,30 +22,27 @@ namespace Somar
 
         }
 
-        private void txtN1_TextChanged(object sender, EventArgs e)
+        private void txtN1_MaskInputRejected(object sender, MaskInputRejectedEventArgs e)
         {
 
         }
 
-        private void txtN2_MaskInputRejected(object sender, MaskInputRejectedEventArgs e)
+        private void txtN2_TextChanged(object sender, EventArgs e)
         {
 
         }
 
         private void btnSoma_Click(object sender, EventArgs e)
         {
-            int n1 = 0;
-            int n2 = 0;
-            int resultado = 0;
+            // Declar as variáveis e converter os valores dos TextBox para inteiro
+            int n1 = Convert.ToInt32(txtN1.Text);
+            int n2 = Convert.ToInt32(txtN2.Text);
 
-            //Converter
-            n1 = Convert.ToInt32(txtN1.Text);
-            n2 = Convert.ToInt32(txtN2.Text);
+            // Realizar a soma
+            int resultado = n1 + n2;
 
-            resultado = n1 + n2;
-
+            //Mostrar o resultado na caixa de texto
             txtResultado.Text = resultado.ToString();
-            
         }
 
         private void txtResultado_TextChanged(object sender, EventArgs e)
@@ -53,4 +50,5 @@ namespace Somar
 
         }
     }
+        
 }

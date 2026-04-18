@@ -8,8 +8,7 @@ Coleção de pequenos projetos em C# (Windows Forms) desenvolvidos para treinar 
 
 ### Projetos incluídos
 
-- **AmbienteGrafico** — Soma de dois valores introduzidos em textboxes, com validação de máscara de entrada.
-- **Somar** — Variante do exercício de soma, com declaração e conversão explícita de variáveis.
+- **Somar** — Soma de dois valores introduzidos em textboxes, com validação de máscara de entrada.
 - **CheckBox** — Seleção de atividades desportivas (Ciclismo, Corrida, Natação) através de checkboxes, com contagem total e listagem das opções escolhidas.
 - **ComboBox** — Combobox preenchida por código com uma lista de cidades, mostrando a cidade selecionada.
 - **Entrega de Pizzas** — Combobox com tipos de pizza e respetivo preço, checkboxes para extras (Extra-queijo, Pimentos, Molho especial) e radio buttons para desconto de 10%, com cálculo do preço final em tempo real.
