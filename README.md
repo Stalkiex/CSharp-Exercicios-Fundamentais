@@ -53,6 +53,8 @@ Seleção de sexo (Masculino/Feminino) através de radio buttons, com opção de
 #### Shrek
 Cálculo do valor de uma avença com base em vários fatores: ano de nascimento, desconto de escalão, desconto de sócio, agravamento, residência no distrito e concelho selecionado (combobox), combinando textboxes, checkboxes, radio button e combobox num único formulário.
 
+![Shrek](imagens/shrek.png)
+
 ---
 
 ### Tecnologias Utilizadas
